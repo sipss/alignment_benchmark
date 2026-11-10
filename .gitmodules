@@ -1,0 +1,3 @@
+[submodule "methods/signal-align"]
+	path = methods/signal-align
+	url = https://github.com/sipss/SignalAlign.git

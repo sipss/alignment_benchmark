@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository contains the MATLAB code and input data for the synthetic and experimental benchmarks reported in *What If… Parametric Time Warping Were Non-Parametric? A Regularized Framework for Chromatographic Alignment*.
+This repository contains the MATLAB code and input data for the synthetic and experimental benchmarks reported in *Non-Parametric Time Warping: A Framework for Chromatographic Alignment Based on Curvature Regularization*.
 
 The benchmark compares polynomial parametric time warping (PTW), spline-based time warping (STW), and regularized non-parametric time warping (NPTW). Synthetic experiments assess alignment accuracy as deformation complexity changes and quantify the effect of initialization, additive noise, baseline variation, and combined perturbations. The experimental benchmark uses gas chromatography–ion mobility spectrometry (GC–IMS) chromatograms.
 
@@ -56,10 +56,10 @@ The benchmark includes the PTW and STW comparison implementations under `methods
 
 ## Installation
 
-Clone the benchmark together with its SignalAlign submodule (replace the placeholder with this benchmark's GitHub URL once published):
+Clone the benchmark together with its SignalAlign submodule:
 
 ```bash
-git clone --recurse-submodules <benchmark-repository-URL>
+git clone --recurse-submodules https://github.com/sipss/alignment_benchmark.git
 ```
 
 If you have already cloned the benchmark without submodules, run from its root directory:
@@ -241,6 +241,6 @@ The repository's experimental input files should be checked against the dataset'
 
 ## Citation and software availability
 
-If this benchmark supports published work, cite the associated article and the experimental dataset. The definitive article citation will be added after publication. SignalAlign is available at https://github.com/sipss/SignalAlign and is pinned as a submodule for this benchmark.
+The associated manuscript, *Non-Parametric Time Warping: A Framework for Chromatographic Alignment Based on Curvature Regularization*, has been submitted to *Chemometrics and Intelligent Laboratory Systems*. If you use this benchmark, please acknowledge the associated manuscript and cite the experimental dataset. The definitive article citation will be added after publication. SignalAlign is available at https://github.com/sipss/SignalAlign and is pinned as a submodule for this benchmark.
 
 The benchmark implementation and the SignalAlign software are maintained as distinct code resources. This repository is the reproducibility package for the comparisons reported in the article, not a replacement for the standalone SignalAlign toolbox.
